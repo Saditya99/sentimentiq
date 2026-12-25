@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+sentimentalModel/
+
+Config Notes.txt
+emotion.sql
